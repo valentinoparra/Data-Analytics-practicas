@@ -1,14 +1,14 @@
---modulo3_unidad1_diseno.sql--
+--modulo2_unidad1_diseno.sql--
 
 create database modulo3;
 
-use modulo3 
+use modulo3;
 
 CREATE TABLE cliente (
-IDclientes INT NOT NULL IDENTITY(1,1)PRIMARY KEY, 
+ID_clientes INT NOT NULL IDENTITY(1,1)PRIMARY KEY, 
 nombre varchar (100) not null,
 perfil_bio text not null,
-fecha_de_registro date not null);
+fecha_registro date not null);
 
  SELECT * FROM cliente;
 
@@ -17,7 +17,7 @@ CREATE TABLE producto (
 IDproducto INT NOT NULL IDENTITY (1,1)PRIMARY KEY,
 descripcion varchar (255) not null,
 precio decimal (10,2) not null,
-estado varchar (2) not null );
+esta_activo varchar (2) not null );
  
  SELECT * FROM producto;
 
